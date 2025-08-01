@@ -27,3 +27,6 @@ def redirectToStudentRoute():
 # main function for running server
 if __name__ == '__main__':
     cfc.run(HOST, PORT, DEBUG)
+
+
+# Author - Arman Das | B.Tech
